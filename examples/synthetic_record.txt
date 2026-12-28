@@ -1,0 +1,14 @@
+[CRIANÇA]
+Nome: Pessoa Fictícia Alfa
+Endereço: Rua Exemplo, 000
+Escola: Escola Imaginária
+E-mail: aluno@example.org
+
+[RESPONSÁVEL]
+Nome: Pessoa Fictícia Beta
+Contato: responsavel@example.org
+
+[CHILD]
+Name: Fictional Student Gamma
+School: Example School
+Date of birth: 2017-01-01
